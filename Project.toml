@@ -19,7 +19,7 @@ StatsFuns = "4c63d2b9-4356-54db-8cca-17b64c39e42c"
 [compat]
 BusinessDays = "^0.9"
 ForwardDiff = "^0.10"
-Optim = "^1"
+Optim = "^1, 2.3"
 Reexport = "^1"
 SpecialFunctions = "^1, 2"
 StatsBase = "0.29,0.30,0.31,0.32,^0.33, 0.34"
